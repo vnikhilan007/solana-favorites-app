@@ -16,32 +16,6 @@ Built with **Rust, Anchor, and TypeScript**, featuring automated tests and local
 
 ---
 
-## 📂 Project Structure
-favorites-app/
-│── Anchor.toml
-│── Cargo.toml
-│── package.json
-│── tsconfig.json
-│── README.md
-│── .gitignore
-│── .prettierignore
-│
-├── programs/ # Anchor smart contracts (Rust)
-│ └── favorites/
-│ ├── src/ # Rust program code
-│ └── Cargo.toml
-│
-├── tests/ # Mocha/TypeScript tests
-│ └── favorites.test.ts
-│
-└── scripts/ # Optional scripts
-
-yaml
-Copy
-Edit
-
----
-
 ## ⚡ How to Run Locally
 
 ### 1. Install Tools
@@ -57,23 +31,16 @@ yarn install
 (or with pnpm)
 
 bash
-Copy
-Edit
 pnpm install
+
 3. Build the Program
 bash
-Copy
-Edit
 anchor build
 4. Run Tests
 bash
-Copy
-Edit
 anchor test
 5. Run Client
 bash
-Copy
-Edit
 anchor run client
 ⚠️ Note: You may need to adjust client and test code for a local Node.js environment.
 For example, if using pg.wallets.myWallet, manually load each keypair instead.
