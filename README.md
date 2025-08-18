@@ -1,2 +1,22 @@
-# solana-favorites-app
-Anchor-based Solana program that stores and manages user favorites using PDAs. Built with Rust and TypeScript, featuring secure account checks, automated testing, and localnet support for learning, experimentation, and portfolio showcase.
+# Favorites App (Anchor + Solana)
+
+This project is an **Anchor-based Solana program** that lets users store and manage their favorites list.  
+It uses **Program Derived Accounts (PDAs)** to ensure each user can only update their own data securely.
+
+## 📌 Features
+- Built with [Anchor](https://www.anchor-lang.com/) on Solana
+- Rust-based smart contract
+- TypeScript + Mocha tests
+- Automated formatting with Prettier
+- Fully localnet compatible
+
+## 🛠 Setup & Installation
+```bash
+# Install dependencies
+pnpm install
+
+# Build Solana program
+anchor build
+
+# Run tests
+anchor test
